@@ -80,6 +80,15 @@ Proyecto desarrollado en Python relacionado con el juego de lógica Rush Hour. P
 - **Tecnologías:** Python.
 - **Repositorio:** https://github.com/Carloslc17/Rushhour.
 
+### ❄️ Spotifice | Python - ZeroC Ice
+
+Plataforma multimedia distribuida desarrollado en Python junto con el Framework ZeroC Ice. Proyecto académico de la asignatura Sistemas Distribuidos.
+
+- **Area:** desarrollo de aplicaciones cliente-servidor.
+- **Tecnologías** Python, ZeroC Ice.
+- **Repositorio** https://github.com/Carloslc17/Spotifice
+- **Nota de Autoría** ⚠️ La base del proyecto fue desarrollada por la profesora de la asignatura
+
 ## 📚 Actualmente interesado en
 
 - Seguir mejorando mis habilidades de desarrollo backend y Full-Stack.
